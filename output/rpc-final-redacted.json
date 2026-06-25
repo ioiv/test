@@ -1,0 +1,102 @@
+[
+  {
+    "site": "https://bscpad.com/",
+    "rpcs": []
+  },
+  {
+    "site": "https://trustpad.io/",
+    "rpcs": []
+  },
+  {
+    "site": "https://seedify.fund/",
+    "rpcs": [
+      {
+        "url": "wss://necessary-frequent-lambo.bsc.quiknode.pro/REDACTED",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://www.poolz.finance/",
+    "rpcs": []
+  },
+  {
+    "site": "https://pad.chaingpt.org/",
+    "rpcs": []
+  },
+  {
+    "site": "https://bullperks.com/",
+    "rpcs": []
+  },
+  {
+    "site": "https://duckstarter.io/",
+    "rpcs": []
+  },
+  {
+    "site": "https://bscs.finance/",
+    "rpcs": []
+  },
+  {
+    "site": "https://launchpad.bscs.finance/",
+    "rpcs": []
+  },
+  {
+    "site": "https://gamezone.io/",
+    "rpcs": []
+  },
+  {
+    "site": "https://www.pinksale.finance/",
+    "rpcs": []
+  },
+  {
+    "site": "https://polkastarter.com/",
+    "rpcs": [
+      {
+        "url": "https://rough-lingering-pine.bsc.quiknode.pro/REDACTED",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/51945-19ba449194a62ae9.js"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://daomaker.com/",
+    "rpcs": []
+  },
+  {
+    "site": "https://pancakeswap.finance/",
+    "rpcs": [
+      {
+        "url": "https://lb.nodies.app/v1/REDACTED",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://metavpad.com/",
+    "rpcs": []
+  },
+  {
+    "site": "https://velaspad.io/",
+    "rpcs": []
+  }
+]

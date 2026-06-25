@@ -1,0 +1,414 @@
+# Embedded RPC scan results
+
+Scope: public homepage/static JS scan. Validation probes used eth_chainId for EVM HTTP endpoints and getHealth for Solana HTTP endpoints. wss endpoints were not actively probed.
+
+## https://bscpad.com/
+- https://ethereum.api.nodesmith.io/v1/mainnet/jsonrpc (Ethereum) - unconfirmed
+- https://ethereum.api.nodesmith.io/v1/ropsten/jsonrpc (Ethereum) - unconfirmed
+- https://ethereum.api.nodesmith.io/v1/rinkeby/jsonrpc (Ethereum) - unconfirmed
+- https://ethereum.api.nodesmith.io/v1/goerli/jsonrpc (Ethereum) - unconfirmed
+- https://ethereum.api.nodesmith.io/v1/kovan/jsonrpc (Ethereum) - unconfirmed
+- wss://mainnet.infura.io/ws/v3/ (Ethereum) - ws-not-probed
+- https://bsc-dataseed.binance.org/ (BSC/BNB) - ok 0x38
+- https://bsc-dataseed1.defibit.io/ (BSC/BNB) - ok 0x38
+- https://bsc-dataseed1.ninicoin.io/ (BSC/BNB) - ok 0x38
+- https://bsc-dataseed3.binance.org/ (BSC/BNB) - ok 0x38
+- https://bsc-dataseed4.defibit.io/ (BSC/BNB) - ok 0x38
+- https://bsc-dataseed3.ninicoin.io/ (BSC/BNB) - ok 0x38
+
+## https://trustpad.io/
+- No RPC URL confirmed from static assets in this pass.
+
+## https://seedify.fund/
+- https://bsc-dataseed.bnbchain.org (BSC/BNB) - ok 0x38
+- https://rpc.ankr.com/bsc (BSC/BNB) - unconfirmed
+- https://1rpc.io/bnb (BSC/BNB) - unconfirmed
+- https://binance.llamarpc.com (BSC/BNB) - unconfirmed
+- https://bsc.drpc.org (BSC/BNB) - ok 0x38
+- https://bsc.publicnode.com (BSC/BNB) - ok 0x38
+- https://polygon-rpc.com/ (Polygon) - unconfirmed
+- https://rpc.ankr.com/polygon (Polygon) - unconfirmed
+- https://1rpc.io/matic (Polygon) - unconfirmed
+- https://polygon.llamarpc.com (Polygon) - unconfirmed
+- https://polygon.drpc.org (Polygon) - ok 0x89
+- https://api.avax.network/ext/bc/C/rpc (Avalanche) - ok 0xa86a
+- https://rpc.ankr.com/avalanche (Avalanche) - unconfirmed
+- https://1rpc.io/avax/c (Avalanche) - unconfirmed
+- https://avalanche.publicnode.com (Avalanche) - ok 0xa86a
+- https://avalanche.drpc.org (Avalanche) - ok 0xa86a
+- https://cloudflare-eth.com (Ethereum) - ok 0x1
+- https://rpc.ankr.com/eth (Ethereum) - unconfirmed
+- https://ethereum.publicnode.com (Ethereum) - ok 0x1
+- https://1rpc.io/eth (Ethereum) - unconfirmed
+- https://eth.drpc.org (Ethereum) - ok 0x1
+- https://rpcapi.fantom.network (Fantom) - ok 0xfa
+- https://rpc.ankr.com/fantom (Fantom) - unconfirmed
+- https://1rpc.io/ftm (Fantom) - unconfirmed
+- https://fantom.publicnode.com (Fantom) - unconfirmed
+- https://fantom.drpc.org (Fantom) - ok 0xfa
+- https://arb1.arbitrum.io/rpc (Arbitrum) - ok 0xa4b1
+- https://rpc.ankr.com/arbitrum (Arbitrum) - unconfirmed
+- https://1rpc.io/arb - unconfirmed
+- https://arbitrum.llamarpc.com (Arbitrum) - unconfirmed
+- https://arbitrum.drpc.org (Arbitrum) - ok 0xa4b1
+- https://mainnet.base.org (Base) - ok 0x2105
+- https://1rpc.io/base (Base) - unconfirmed
+- https://base.llamarpc.com (Base) - unconfirmed
+- https://base.drpc.org (Base) - ok 0x2105
+- https://abstract.drpc.org (Abstract) - ok 0xab5
+- https://rpc.immutable.com (Immutable zkEVM) - ok 0x343b
+- https://immutable-zkevm.drpc.org (Polygon) - ok 0x343b
+- https://rpc-amoy.polygon.technology/ (Polygon) - ok 0x13882
+- https://api.avax-test.network/ext/bc/C/rpc (Avalanche) - ok 0xa869
+- https://rpc2.sepolia.org - unconfirmed
+- https://sepolia-rollup.arbitrum.io/rpc (Arbitrum) - ok 0x66eee
+- https://sepolia.base.org (Base) - ok 0x14a34
+- https://rpc.testnet.immutable.com (Immutable zkEVM) - ok 0x34a1
+- https://rpc.testnet.fantom.network (Fantom) - unconfirmed
+- wss://necessary-frequent-lambo.bsc.quiknode.pro/49eeadf459116acc0202b53344e4a831f04a2eda (BSC/BNB) - ws-not-probed
+- wss://necessary-frequent-lambo.base-mainnet.quiknode.pro/49eeadf459116acc0202b53344e4a831f04a2eda (Base) - ws-not-probed
+- http://api.devnet.solana.com (Solana) - ok Solana getHealth
+- http://api.testnet.solana.com (Solana) - ok Solana getHealth
+- http://api.mainnet-beta.solana.com/ (Solana) - ok Solana getHealth
+- https://api.devnet.solana.com (Solana) - ok Solana getHealth
+- https://api.testnet.solana.com (Solana) - ok Solana getHealth
+- https://api.mainnet-beta.solana.com/ (Solana) - ok Solana getHealth
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (BSC/BNB) - ok 0x61
+- https://56.rpc.thirdweb.com (BSC/BNB) - ok 0x38
+
+## https://www.poolz.finance/
+- https://arb1.arbitrum.io/rpc (Arbitrum) - ok 0xa4b1
+- https://api.avax.network/ext/bc/C/rpc (Avalanche) - ok 0xa86a
+- https://api.avax-test.network/ext/bc/C/rpc (Avalanche) - ok 0xa869
+- https://mainnet.base.org (Base) - ok 0x2105
+- https://56.rpc.thirdweb.com (BSC/BNB) - ok 0x38
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (BSC/BNB) - ok 0x61
+- https://rpc.fuse.io (Fuse) - ok 0x7a
+- https://1666600000.rpc.thirdweb.com (Harmony) - ok 0x63564c40
+- https://rpc.linea.build (Linea) - ok 0xe708
+- wss://rpc.linea.build (Linea) - ws-not-probed
+- https://rpc.mainnet.lukso.network (Lukso) - ok 0x2a
+- wss://ws-rpc.mainnet.lukso.network (Lukso) - ws-not-probed
+- https://eth.merkle.io (Ethereum) - ok 0x1
+- https://pacific-rpc.manta.network/http (Manta) - ok 0xa9
+- https://pacific-rpc.sepolia-testnet.manta.network/http (Manta) - ok 0x34816e
+- https://moonbeam.public.blastapi.io (Moonbeam) - unconfirmed
+- wss://moonbeam.public.blastapi.io (Moonbeam) - ws-not-probed
+- https://rpc.mainnet.oasys.games (Ethereum) - ok 0xf8
+- https://polygon-rpc.com (Polygon) - unconfirmed
+- https://rpc-amoy.polygon.technology (Polygon) - ok 0x13882
+- https://sepolia.drpc.org - ok 0xaa36a7
+- https://rpc.telos.net - ok 0x28
+- https://rpc.viction.xyz - ok 0x58
+- https://v1.mainnet.godwoken.io/rpc (Ethereum) - ok 0x116ea
+- https://rpc.poolz.finance/coti - unconfirmed
+
+## https://pad.chaingpt.org/
+- https://rpc.walletconnect.org/v1 - unconfirmed
+- https://rpc.walletconnect.org/v1/ - unconfirmed
+- https://ethereum-rpc.publicnode.com (Ethereum) - ok 0x1
+- https://bsc-rpc.publicnode.com (BSC/BNB) - ok 0x38
+- https://polygon-bor-rpc.publicnode.com (Polygon) - ok 0x89
+- https://api.avax.network/ext/bc/C/rpc (Avalanche) - ok 0xa86a
+- https://arb1.arbitrum.io/rpc (Arbitrum) - ok 0xa4b1
+- https://base-rpc.publicnode.com/ (Base) - ok 0x2105
+- https://mainnet.era.zksync.io (zkSync Era) - ok 0x144
+- https://rpc.coredao.org - ok 0x45c
+- https://rpc.xlayer.tech - ok 0xc4
+- https://rpc.linea.build (Linea) - ok 0xe708
+- https://rpc.blast.io - ok 0x13e31
+- https://rpc.berachain.com (zkSync Era) - ok 0x138de
+- https://sonic.drpc.org - ok 0x92
+- https://bold-patient-pool.kaia-mainnet.quiknode.pro/38fe21b17b353a52cd80c12a52f858141c22de48/ (Ethereum) - ok 0x2019
+- https://rpc.matchain.io - ok 0x2ba
+- https://somnia-rpc.publicnode.com - ok 0x13a7
+- https://rpc3.monad.xyz - ok 0x8f
+- https://mainnet.coti.io/rpc (Ethereum) - ok 0x282b34
+- https://rpc.immutable.com (Immutable zkEVM) - ok 0x343b
+- https://rpc.incentiv.io - ok 0x5e25
+- https://rpc3.testnet.incentiv.io - unconfirmed
+- https://rpc.walletconnect.org - unconfirmed
+- https://sepolia-rollup.arbitrum.io/rpc (Arbitrum) - ok 0x66eee
+- https://api.avax-test.network/ext/bc/C/rpc (Avalanche) - ok 0xa869
+- https://mainnet.base.org (Base) - ok 0x2105
+- https://sepolia.base.org (Base) - ok 0x14a34
+- https://rpc.testnet.immutable.com (Immutable zkEVM) - ok 0x34a1
+- wss://rpc.linea.build (Linea) - ws-not-probed
+- https://rpc.sepolia.linea.build (Linea) - ok 0xe705
+- wss://rpc.sepolia.linea.build (Linea) - ws-not-probed
+- https://testnet-rpc.monad.xyz - ok 0x279f
+- https://rpc-amoy.polygon.technology (Polygon) - ok 0x13882
+- https://dream-rpc.somnia.network - ok 0xc488
+- https://rpc.soniclabs.com - ok 0x92
+- https://rpc.blaze.soniclabs.com - unconfirmed
+- https://xlayertestrpc.okx.com - ok 0x7a0
+- wss://mainnet.era.zksync.io/ws (zkSync Era) - ws-not-probed
+- https://56.rpc.thirdweb.com (BSC/BNB) - ok 0x38
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (BSC/BNB) - ok 0x61
+- https://eth.merkle.io (Ethereum) - ok 0x1
+- https://polygon-rpc.com (Polygon) - unconfirmed
+- https://sepolia.drpc.org - ok 0xaa36a7
+- https://bsc-dataseed.bnbchain.org (BSC/BNB) - ok 0x38
+- https://bsc-dataseed1.defibit.io (BSC/BNB) - ok 0x38
+
+## https://bullperks.com/
+- No RPC URL confirmed from static assets in this pass.
+
+## https://duckstarter.io/
+- No RPC URL confirmed from static assets in this pass.
+
+## https://bscs.finance/
+- No RPC URL confirmed from static assets in this pass.
+
+## https://launchpad.bscs.finance/
+- https://bsc-dataseed.binance.org (BSC/BNB) - ok 0x38
+- https://bsc-dataseed1.defibit.io (BSC/BNB) - ok 0x38
+- https://rpc.walletconnect.org - unconfirmed
+- https://rpc.walletconnect.com - unconfirmed
+- https://arb1.arbitrum.io/rpc (Arbitrum) - ok 0xa4b1
+- https://api.avax.network/ext/bc/C/rpc (Avalanche) - ok 0xa86a
+- https://mainnet.base.org (Base) - ok 0x2105
+- https://56.rpc.thirdweb.com (BSC/BNB) - ok 0x38
+- https://eth.merkle.io (Ethereum) - ok 0x1
+- https://polygon.drpc.org (Polygon) - ok 0x89
+- https://binance.llamarpc.com (BSC/BNB) - unconfirmed
+- https://250.rpc.thirdweb.com - ok 0xfa
+- https://mainnet.era.zksync.io (zkSync Era) - ok 0x144
+- wss://mainnet.era.zksync.io/ws (zkSync Era) - ws-not-probed
+- https://opbnb-mainnet-rpc.bnbchain.org (BSC/BNB) - ok 0xcc
+- https://rpc.dogechain.dog - ok 0x7d0
+- https://evm-rpc.sei-apis.com/ - ok 0x531
+- https://bsc-dataseed4.defibit.io (BSC/BNB) - ok 0x38
+
+## https://gamezone.io/
+- No RPC URL confirmed from static assets in this pass.
+
+## https://www.pinksale.finance/
+- No RPC URL confirmed from static assets in this pass.
+
+## https://polkastarter.com/
+- https://cloudflare-eth.com (Ethereum) - ok 0x1
+- https://arb1.arbitrum.io/rpc (Arbitrum) - ok 0xa4b1
+- https://sepolia-rollup.arbitrum.io/rpc (Arbitrum) - ok 0x66eee
+- https://api.avax.network/ext/bc/C/rpc (Avalanche) - ok 0xa86a
+- https://api.avax-test.network/ext/bc/C/rpc (Avalanche) - ok 0xa869
+- https://mainnet.base.org (Base) - ok 0x2105
+- https://rpc.ankr.com/bsc (BSC/BNB) - unconfirmed
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (BSC/BNB) - ok 0x61
+- https://polygon-rpc.com (Polygon) - unconfirmed
+- https://rpc.ankr.com/polygon_mumbai (Polygon) - unconfirmed
+- https://rpc.sepolia.org - unconfirmed
+- https://evm-rpc.sei-apis.com/ - ok 0x531
+- https://evm-rpc-testnet.sei-apis.com - ok 0x530
+- https://quiet-light-sanctuary.base-mainnet.quiknode.pro/750c2d51e06f890ab4d74639f07d4d766f2e9528 (Base) - ok 0x2105
+- https://ethereum-sepolia-rpc.publicnode.com (Ethereum) - ok 0xaa36a7
+- https://skilled-white-brook.quiknode.pro/958dad07f7dbcfef3a8bcbacd5f66e7ab5f7bdc7 - ok 0x1
+- https://rough-lingering-pine.bsc.quiknode.pro/12e1b3ca995d3592a310eec233a71722aa8b75b4 (BSC/BNB) - ok 0x38
+
+## https://daomaker.com/
+- http://api.devnet.solana.com (Solana) - ok Solana getHealth
+- http://api.testnet.solana.com (Solana) - ok Solana getHealth
+- http://api.mainnet-beta.solana.com/ (Solana) - ok Solana getHealth
+- https://api.devnet.solana.com (Solana) - ok Solana getHealth
+- https://api.testnet.solana.com (Solana) - ok Solana getHealth
+- https://api.mainnet-beta.solana.com/ (Solana) - ok Solana getHealth
+- https://rpc.step.network - ok 0x4d2
+- https://rpc.tenet.org - unconfirmed
+- https://ethereum-rpc.publicnode.com (Ethereum) - ok 0x1
+- https://eth-mainnet.public.blastapi.io (Ethereum) - ok 0x1
+- https://rpc.mevblocker.io - ok 0x1
+- https://bsc.publicnode.com (BSC/BNB) - ok 0x38
+- https://bsc-dataseed1.defibit.io (BSC/BNB) - ok 0x38
+- https://1rpc.io/bnb (BSC/BNB) - unconfirmed
+- https://polygon-bor-rpc.publicnode.com (Polygon) - ok 0x89
+- https://1rpc.io/matic (Polygon) - unconfirmed
+- https://polygon-pokt.nodies.app (Polygon) - ok 0x89
+- https://rpc.fantom.network (Fantom) - ok 0xfa
+- https://1rpc.io/ftm (Fantom) - unconfirmed
+- https://tenet-evm.publicnode.com - unconfirmed
+- https://base-rpc.publicnode.com (Base) - ok 0x2105
+- https://1rpc.io/base (Base) - unconfirmed
+- https://base-pokt.nodies.app (Base) - ok 0x2105
+- https://arbitrum-one-rpc.publicnode.com (Arbitrum) - ok 0xa4b1
+- https://arb1.arbitrum.io/rpc (Arbitrum) - ok 0xa4b1
+- https://1rpc.io/arb - unconfirmed
+- https://1rpc.io/celo - unconfirmed
+- https://avalanche-c-chain-rpc.publicnode.com (Avalanche) - ok 0xa86a
+- https://api.avax.network/ext/bc/C/rpc (Avalanche) - ok 0xa86a
+- https://1rpc.io/avax/c (Avalanche) - unconfirmed
+- https://linea-rpc.publicnode.com (Linea) - ok 0xe708
+- https://rpc.linea.build (Linea) - ok 0xe708
+- https://1rpc.io/linea (Linea) - unconfirmed
+- https://mainnet.era.zksync.io (zkSync Era) - ok 0x144
+- https://1rpc.io/zksync2-era (zkSync Era) - unconfirmed
+- https://kava-evm-rpc.publicnode.com - ok 0x8ae
+- https://rpc.ankr.com/kava_evm - ok 0x8ae
+- https://kava-pokt.nodies.app - ok 0x8ae
+- https://1rpc.io/ - unconfirmed
+- https://solana-mainnet.g.alchemy.com/v2/04IthQuK85_FnmSF_Eyff (Solana) - ok Solana getHealth
+- https://api.mainnet-beta.solana.com (Solana) - ok Solana getHealth
+- https://rpc.walletconnect.org/v1 - unconfirmed
+- https://rpc.walletconnect.org - unconfirmed
+- https://rpc.walletconnect.org/v1/ - unconfirmed
+- https://rpc.walletconnect.org/v1/json-rpc - unconfirmed
+- https://mainnet.base.org (Base) - ok 0x2105
+- https://56.rpc.thirdweb.com (BSC/BNB) - ok 0x38
+- https://250.rpc.thirdweb.com - ok 0xfa
+- wss://rpc.linea.build (Linea) - ws-not-probed
+- https://eth.merkle.io (Ethereum) - ok 0x1
+- https://polygon.drpc.org (Polygon) - ok 0x89
+- wss://mainnet.era.zksync.io/ws (zkSync Era) - ws-not-probed
+
+## https://pancakeswap.finance/
+- https://sepolia-rollup.arbitrum.io/rpc (Arbitrum) - ok 0x66eee
+- https://arb1.arbitrum.io/rpc (Arbitrum) - ok 0xa4b1
+- https://sepolia.base.org (Base) - ok 0x14a34
+- https://bsc-dataseed.bnbchain.org/ (BSC/BNB) - ok 0x38
+- https://rpc.monad.xyz - ok 0x8f
+- https://rpc1.monad.xyz - ok 0x8f
+- https://rpc3.monad.xyz - ok 0x8f
+- https://rpc-mainnet.monadinfra.com (Ethereum) - ok 0x8f
+- https://monad-mainnet.g.alchemy.com/v2/gnxn3T4VyKh1hmL6G4ARk (Ethereum) - unconfirmed
+- https://tiniest-yolo-dew.monad-mainnet.quiknode.pro/2147641b9574aa3bfd7eb3ad9789114cfb7572a2 (Ethereum) - unconfirmed
+- https://bsc-dataseed1.binance.org (BSC/BNB) - ok 0x38
+- https://rpc-mainnet.maticvigil.com/ (Polygon) - unconfirmed
+- https://rpc-mumbai.matic.today/ (Polygon) - unconfirmed
+- https://api.avax.network/ext/bc/C/rpc (Avalanche) - ok 0xa86a
+- https://api.avax-test.network/ext/bc/C/rpc (Avalanche) - ok 0xa869
+- https://free.rpcpool.com - unconfirmed
+- https://sepolia.drpc.org - ok 0xaa36a7
+- https://eth.merkle.io (Ethereum) - ok 0x1
+- https://opbnb-mainnet-rpc.bnbchain.org (BSC/BNB) - ok 0xcc
+- https://rpc.walletconnect.org - unconfirmed
+- http://api.devnet.solana.com (Solana) - ok Solana getHealth
+- http://api.testnet.solana.com (Solana) - ok Solana getHealth
+- http://api.mainnet-beta.solana.com/ (Solana) - ok Solana getHealth
+- https://api.devnet.solana.com (Solana) - ok Solana getHealth
+- https://api.testnet.solana.com (Solana) - ok Solana getHealth
+- https://api.mainnet-beta.solana.com/ (Solana) - ok Solana getHealth
+- https://goerli-rollup.arbitrum.io/rpc (Arbitrum) - unconfirmed
+- https://rpc.goerli.linea.build (Linea) - unconfirmed
+- wss://rpc.goerli.linea.build (Linea) - ws-not-probed
+- https://polygon-rpc.com (Polygon) - unconfirmed
+- https://56.rpc.thirdweb.com (BSC/BNB) - ok 0x38
+- https://testnet-rpc.monad.xyz - ok 0x279f
+- https://rpc.walletconnect.org/v1 - unconfirmed
+- https://rpc.walletconnect.org/v1/ - unconfirmed
+- https://polygon.drpc.org (Polygon) - ok 0x89
+- https://polygon.publicnode.com (Polygon) - ok 0x89
+- https://polygon-public.nodies.app/ (Polygon) - ok 0x89
+- https://rpc.scroll.io - ok 0x82750
+- wss://wss-rpc.scroll.io/ws - ws-not-probed
+- https://pancake-solanam-09ac.mainnet.rpcpool.com (Solana) - unconfirmed
+- https://robinett-76ulze-fast-mainnet.helius-rpc.com (Ethereum) - unconfirmed
+- https://api.mainnet-beta.solana.com (Solana) - ok Solana getHealth
+- https://5.rpc.thirdweb.com - rpc-error-response
+- https://sepolia-rpc.scroll.io - ok 0x8274f
+- https://rpc.linea.build (Linea) - ok 0xe708
+- wss://rpc.linea.build (Linea) - ws-not-probed
+- https://mainnet.base.org (Base) - ok 0x2105
+- https://arbitrum-mainnet.rpc.privy.systems (Arbitrum) - unconfirmed
+- https://arb-mainnet.g.alchemy.com/v2 (Arbitrum) - unconfirmed
+- wss://arb-mainnet.g.alchemy.com/v2 (Arbitrum) - ws-not-probed
+- https://arbitrum-mainnet.infura.io/v3 (Arbitrum) - unconfirmed
+- wss://arbitrum-mainnet.infura.io/ws/v3 (Arbitrum) - ws-not-probed
+- https://arbitrum-sepolia.rpc.privy.systems (Arbitrum) - unconfirmed
+- https://base-mainnet.rpc.privy.systems (Base) - unconfirmed
+- https://base-mainnet.blastapi.io (Base) - unconfirmed
+- wss://base-mainnet.blastapi.io (Base) - ws-not-probed
+- https://base-sepolia.rpc.privy.systems (Base) - unconfirmed
+- https://celo-mainnet.infura.io/v3 (Ethereum) - unconfirmed
+- https://mainnet.rpc.privy.systems (Ethereum) - unconfirmed
+- https://eth-mainnet.g.alchemy.com/v2 (Ethereum) - unconfirmed
+- wss://eth-mainnet.g.alchemy.com/v2 (Ethereum) - ws-not-probed
+- https://mainnet.infura.io/v3 (Ethereum) - unconfirmed
+- wss://mainnet.infura.io/ws/v3 (Ethereum) - ws-not-probed
+- https://cloudflare-eth.com (Ethereum) - ok 0x1
+- https://optimism-mainnet.rpc.privy.systems (Optimism) - unconfirmed
+- https://opt-mainnet.g.alchemy.com/v2 (Ethereum) - unconfirmed
+- wss://opt-mainnet.g.alchemy.com/v2 (Ethereum) - ws-not-probed
+- https://optimism-mainnet.infura.io/v3 (Optimism) - unconfirmed
+- wss://optimism-mainnet.infura.io/ws/v3 (Optimism) - ws-not-probed
+- https://optimism-sepolia.rpc.privy.systems (Optimism) - unconfirmed
+- https://optimism-sepolia.infura.io/v3 (Optimism) - unconfirmed
+- https://polygon-mainnet.rpc.privy.systems (Polygon) - unconfirmed
+- https://polygon-mainnet.g.alchemy.com/v2 (Polygon) - unconfirmed
+- wss://polygon-mainnet.g.alchemy.com/v2 (Polygon) - ws-not-probed
+- https://polygon-mainnet.infura.io/v3 (Polygon) - unconfirmed
+- wss://polygon-mainnet.infura.io/ws/v3 (Polygon) - ws-not-probed
+- https://polygon-amoy.rpc.privy.systems (Polygon) - unconfirmed
+- https://polygon-amoy.infura.io/v3 (Polygon) - unconfirmed
+- wss://polygon-amoy.infura.io/ws/v3 (Polygon) - ws-not-probed
+- https://rpc-amoy.polygon.technology (Polygon) - ok 0x13882
+- https://sepolia.rpc.privy.systems - unconfirmed
+- https://eth-sepolia.g.alchemy.com/v2 (Ethereum) - unconfirmed
+- wss://eth-sepolia.g.alchemy.com/v2 (Ethereum) - ws-not-probed
+- https://sepolia.infura.io/v3 - unconfirmed
+- wss://sepolia.infura.io/ws/v3 - ws-not-probed
+- https://rpc.sepolia.org - unconfirmed
+- https://rpc.zora.energy - ok 0x76adf1
+- wss://rpc.zora.energy - ws-not-probed
+- https://sepolia.rpc.zora.energy - ok 0x3b9ac9ff
+- wss://sepolia.rpc.zora.energy - ws-not-probed
+- https://testnet.rpc.zora.energy - unconfirmed
+- wss://testnet.rpc.zora.energy - ws-not-probed
+- https://ethereum-holesky.publicnode.com (Ethereum) - unconfirmed
+- https://celo-alfajores.infura.io/v3 - unconfirmed
+- https://api.node.glif.io/rpc/v1 - ok 0x13a
+- https://api.calibration.node.glif.io/rpc/v1 - ok 0x4cb2f
+- https://berachain-artio.rpc.privy.systems (zkSync Era) - unconfirmed
+- https://rpc.mainnet.lukso.network (Lukso) - ok 0x2a
+- wss://ws-rpc.mainnet.lukso.network (Lukso) - ws-not-probed
+- https://linea-goerli.infura.io/v3 (Linea) - unconfirmed
+- wss://linea-goerli.infura.io/ws/v3 (Linea) - ws-not-probed
+- https://rpc.redstonechain.com - unconfirmed
+- https://rpc.garnetchain.com - unconfirmed
+- https://rpc.wallet.coinbase.com (Base) - rpc-error-response
+- https://rpc.walletconnect.org/v1/?chainId=eip155: - unconfirmed
+- https://80001.rpc.thirdweb.com - rpc-error-response
+- https://opbnb-mainnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3 (BSC/BNB) - ok 0xcc
+- https://bsc-dataseed.bnbchain.org (BSC/BNB) - ok 0x38
+- https://open-platform-ap.nodereal.io/ - unconfirmed
+- https://ethereum.api.nodesmith.io/v1/mainnet/jsonrpc (Ethereum) - unconfirmed
+- https://ethereum.api.nodesmith.io/v1/ropsten/jsonrpc (Ethereum) - unconfirmed
+- https://ethereum.api.nodesmith.io/v1/rinkeby/jsonrpc (Ethereum) - unconfirmed
+- https://ethereum.api.nodesmith.io/v1/goerli/jsonrpc (Ethereum) - unconfirmed
+- https://ethereum.api.nodesmith.io/v1/kovan/jsonrpc (Ethereum) - unconfirmed
+- https://mainnet.era.zksync.io (zkSync Era) - ok 0x144
+- wss://mainnet.era.zksync.io/ws (zkSync Era) - ws-not-probed
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (BSC/BNB) - ok 0x61
+- https://opbnb-testnet-rpc.bnbchain.org (BSC/BNB) - ok 0x15eb
+- https://arbitrum-one.publicnode.com (Arbitrum) - ok 0xa4b1
+- https://bsc.publicnode.com (BSC/BNB) - ok 0x38
+- https://bsc-dataseed1.defibit.io (BSC/BNB) - ok 0x38
+- https://bsc-dataseed1.bnbchain.org (BSC/BNB) - ok 0x38
+- https://bsc-testnet-dataseed.bnbchain.org (BSC/BNB) - ok 0x61
+- https://bsc-prebsc-dataseed.bnbchain.org (BSC/BNB) - ok 0x61
+- https://ethereum.publicnode.com (Ethereum) - ok 0x1
+- https://eth-goerli.public.blastapi.io (Ethereum) - unconfirmed
+- https://linea-testnet.rpc.thirdweb.com (Linea) - rpc-error-response
+- https://consensys-zkevm-goerli-prealpha.infura.io/v3/93e8a17747e34ec0ac9a554c1b403965 (Polygon) - unconfirmed
+- https://base.publicnode.com (Base) - ok 0x2105
+- https://testnet-rpc2.monad.xyz/52227f026fa8fac9e2014c58fbf5643369b3bfc6 - ok 0x279f
+- https://lb.nodies.app/v1/2e310df0bb5746dfa7b75c789b5a86a6 - ok 0x38
+- https://lb.nodies.app/v1/685a68cebea644a5bda56d7d86c7a58d - ok 0x1
+- https://lb.nodies.app/v1/5067d159444c4d159b9d2c7ebc356c1a - ok 0xa4b1
+- https://opbnb.publicnode.com (BSC/BNB) - ok 0xcc
+- https://lb.nodies.app/v1/0abc2c55fd444b198a6b2f72b17529bb - ok 0x2105
+- https://base.meowrpc.com (Base) - ok 0x2105
+- https://eth.llamarpc.com (Ethereum) - unconfirmed
+- https://bsc-dataseed.binance.org (BSC/BNB) - ok 0x38
+- https://rpc.ftm.tools (Fantom) - unconfirmed
+- https://rpc.api.moonbeam.network (Moonbeam) - ok 0x504
+- https://zkevm-rpc.com (Polygon) - ok 0x44d
+- https://pacific-rpc.manta.network/http (Manta) - ok 0xa9
+- https://rpc.ankr.com/blast - unconfirmed
+- https://rpcman.orbs.network/rpc?chainId= - unconfirmed
+
+## https://metavpad.com/
+- No RPC URL confirmed from static assets in this pass.
+
+## https://velaspad.io/
+- No RPC URL confirmed from static assets in this pass.
+
+

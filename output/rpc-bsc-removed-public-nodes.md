@@ -1,0 +1,45 @@
+# Removed BSC public nodes
+
+- https://bsc-dataseed.binance.org/ (https://bscpad.com/) - ChainList/BNB public dataseed RPC
+- https://bsc-dataseed1.defibit.io/ (https://bscpad.com/) - ChainList/BNB public dataseed RPC
+- https://bsc-dataseed1.ninicoin.io/ (https://bscpad.com/) - ChainList/BNB public dataseed RPC
+- https://bsc-dataseed3.binance.org/ (https://bscpad.com/) - ChainList/BNB public dataseed RPC
+- https://bsc-dataseed4.defibit.io/ (https://bscpad.com/) - ChainList/BNB public dataseed RPC
+- https://bsc-dataseed3.ninicoin.io/ (https://bscpad.com/) - ChainList/BNB public dataseed RPC
+- https://bsc-dataseed.bnbchain.org (https://seedify.fund/) - BNB Chain official public RPC
+- https://rpc.ankr.com/bsc (https://seedify.fund/) - Ankr public RPC
+- https://1rpc.io/bnb (https://seedify.fund/) - 1RPC public RPC
+- https://binance.llamarpc.com (https://seedify.fund/) - LlamaRPC public RPC
+- https://bsc.drpc.org (https://seedify.fund/) - dRPC public RPC
+- https://bsc.publicnode.com (https://seedify.fund/) - PublicNode public RPC
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (https://seedify.fund/) - BNB Chain official public RPC
+- https://56.rpc.thirdweb.com (https://seedify.fund/) - Thirdweb public RPC
+- https://56.rpc.thirdweb.com (https://www.poolz.finance/) - Thirdweb public RPC
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (https://www.poolz.finance/) - BNB Chain official public RPC
+- https://bsc-rpc.publicnode.com (https://pad.chaingpt.org/) - PublicNode public RPC
+- https://56.rpc.thirdweb.com (https://pad.chaingpt.org/) - Thirdweb public RPC
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (https://pad.chaingpt.org/) - BNB Chain official public RPC
+- https://bsc-dataseed.bnbchain.org (https://pad.chaingpt.org/) - BNB Chain official public RPC
+- https://bsc-dataseed1.defibit.io (https://pad.chaingpt.org/) - ChainList/BNB public dataseed RPC
+- https://bsc-dataseed.binance.org (https://launchpad.bscs.finance/) - ChainList/BNB public dataseed RPC
+- https://bsc-dataseed1.defibit.io (https://launchpad.bscs.finance/) - ChainList/BNB public dataseed RPC
+- https://56.rpc.thirdweb.com (https://launchpad.bscs.finance/) - Thirdweb public RPC
+- https://binance.llamarpc.com (https://launchpad.bscs.finance/) - LlamaRPC public RPC
+- https://bsc-dataseed4.defibit.io (https://launchpad.bscs.finance/) - ChainList/BNB public dataseed RPC
+- https://rpc.ankr.com/bsc (https://polkastarter.com/) - Ankr public RPC
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (https://polkastarter.com/) - BNB Chain official public RPC
+- https://bsc.publicnode.com (https://daomaker.com/) - PublicNode public RPC
+- https://bsc-dataseed1.defibit.io (https://daomaker.com/) - ChainList/BNB public dataseed RPC
+- https://1rpc.io/bnb (https://daomaker.com/) - 1RPC public RPC
+- https://56.rpc.thirdweb.com (https://daomaker.com/) - Thirdweb public RPC
+- https://bsc-dataseed.bnbchain.org/ (https://pancakeswap.finance/) - BNB Chain official public RPC
+- https://bsc-dataseed1.binance.org (https://pancakeswap.finance/) - ChainList/BNB public dataseed RPC
+- https://56.rpc.thirdweb.com (https://pancakeswap.finance/) - Thirdweb public RPC
+- https://bsc-dataseed.bnbchain.org (https://pancakeswap.finance/) - BNB Chain official public RPC
+- https://data-seed-prebsc-1-s1.bnbchain.org:8545 (https://pancakeswap.finance/) - BNB Chain official public RPC
+- https://bsc.publicnode.com (https://pancakeswap.finance/) - PublicNode public RPC
+- https://bsc-dataseed1.defibit.io (https://pancakeswap.finance/) - ChainList/BNB public dataseed RPC
+- https://bsc-dataseed1.bnbchain.org (https://pancakeswap.finance/) - BNB Chain official public RPC
+- https://bsc-testnet-dataseed.bnbchain.org (https://pancakeswap.finance/) - BNB Chain official public RPC
+- https://bsc-prebsc-dataseed.bnbchain.org (https://pancakeswap.finance/) - BNB Chain official public RPC
+- https://bsc-dataseed.binance.org (https://pancakeswap.finance/) - ChainList/BNB public dataseed RPC

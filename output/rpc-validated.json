@@ -1,0 +1,4133 @@
+[
+  {
+    "site": "https://bscpad.com/",
+    "rpcs": [
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/mainnet/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/2.fbe26107.chunk.js"
+        ]
+      },
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/ropsten/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/2.fbe26107.chunk.js"
+        ]
+      },
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/rinkeby/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/2.fbe26107.chunk.js"
+        ]
+      },
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/goerli/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/2.fbe26107.chunk.js"
+        ]
+      },
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/kovan/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/2.fbe26107.chunk.js"
+        ]
+      },
+      {
+        "url": "wss://mainnet.infura.io/ws/v3/",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://bscpad.com/static/js/2.fbe26107.chunk.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed.binance.org/",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/main.0434ec8c.chunk.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed1.defibit.io/",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/main.0434ec8c.chunk.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed1.ninicoin.io/",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/main.0434ec8c.chunk.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed3.binance.org/",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/main.0434ec8c.chunk.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed4.defibit.io/",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/main.0434ec8c.chunk.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed3.ninicoin.io/",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://bscpad.com/static/js/main.0434ec8c.chunk.js"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://trustpad.io/",
+    "rpcs": []
+  },
+  {
+    "site": "https://seedify.fund/",
+    "rpcs": [
+      {
+        "url": "https://bsc-dataseed.bnbchain.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/bsc",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32000, \"message\": \"Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/bnb",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://binance.llamarpc.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://bsc.drpc.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://bsc.publicnode.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://polygon-rpc.com/",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"error\":\"message: API key disabled, reason: tenant disabled, json-rpc code: -32051, rest code: 403\"}"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/polygon",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32000, \"message\": \"Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/matic",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://polygon.llamarpc.com",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://polygon.drpc.org",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x89"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://api.avax.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/avalanche",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32000, \"message\": \"Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/avax/c",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://avalanche.publicnode.com",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://avalanche.drpc.org",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://cloudflare-eth.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/eth",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32000, \"message\": \"Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://ethereum.publicnode.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/eth",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://eth.drpc.org",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpcapi.fantom.network",
+        "chain": "Fantom",
+        "validation": {
+          "status": "ok",
+          "detail": "0xfa"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/fantom",
+        "chain": "Fantom",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32000, \"message\": \"Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/ftm",
+        "chain": "Fantom",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://fantom.publicnode.com",
+        "chain": "Fantom",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 unsupported platform"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://fantom.drpc.org",
+        "chain": "Fantom",
+        "validation": {
+          "status": "ok",
+          "detail": "0xfa"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://arb1.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/arbitrum",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32000, \"message\": \"Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/arb",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://arbitrum.llamarpc.com",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://arbitrum.drpc.org",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/base",
+        "chain": "Base",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://base.llamarpc.com",
+        "chain": "Base",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "521 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://base.drpc.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://abstract.drpc.org",
+        "chain": "Abstract",
+        "validation": {
+          "status": "ok",
+          "detail": "0xab5"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc.immutable.com",
+        "chain": "Immutable zkEVM",
+        "validation": {
+          "status": "ok",
+          "detail": "0x343b"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://immutable-zkevm.drpc.org",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x343b"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc-amoy.polygon.technology/",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x13882"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://api.avax-test.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa869"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc2.sepolia.org",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 This operation was aborted"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://sepolia-rollup.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x66eee"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://sepolia.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x14a34"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc.testnet.immutable.com",
+        "chain": "Immutable zkEVM",
+        "validation": {
+          "status": "ok",
+          "detail": "0x34a1"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://rpc.testnet.fantom.network",
+        "chain": "Fantom",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "wss://necessary-frequent-lambo.bsc.quiknode.pro/49eeadf459116acc0202b53344e4a831f04a2eda",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "wss://necessary-frequent-lambo.base-mainnet.quiknode.pro/49eeadf459116acc0202b53344e4a831f04a2eda",
+        "chain": "Base",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "http://api.devnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "http://api.testnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "http://api.mainnet-beta.solana.com/",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://api.devnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://api.testnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://api.mainnet-beta.solana.com/",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/pages/_app-0b505849ed34ccee.js"
+        ]
+      },
+      {
+        "url": "https://data-seed-prebsc-1-s1.bnbchain.org:8545",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x61"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/5959-fa39cac625357da2.js"
+        ]
+      },
+      {
+        "url": "https://56.rpc.thirdweb.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://seedify.fund/_next/static/chunks/5959-fa39cac625357da2.js"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://www.poolz.finance/",
+    "rpcs": [
+      {
+        "url": "https://arb1.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://api.avax.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://api.avax-test.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa869"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://56.rpc.thirdweb.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://data-seed-prebsc-1-s1.bnbchain.org:8545",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x61"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://rpc.fuse.io",
+        "chain": "Fuse",
+        "validation": {
+          "status": "ok",
+          "detail": "0x7a"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://1666600000.rpc.thirdweb.com",
+        "chain": "Harmony",
+        "validation": {
+          "status": "ok",
+          "detail": "0x63564c40"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://rpc.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ok",
+          "detail": "0xe708"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "wss://rpc.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://rpc.mainnet.lukso.network",
+        "chain": "Lukso",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2a"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "wss://ws-rpc.mainnet.lukso.network",
+        "chain": "Lukso",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://eth.merkle.io",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://pacific-rpc.manta.network/http",
+        "chain": "Manta",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa9"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://pacific-rpc.sepolia-testnet.manta.network/http",
+        "chain": "Manta",
+        "validation": {
+          "status": "ok",
+          "detail": "0x34816e"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://moonbeam.public.blastapi.io",
+        "chain": "Moonbeam",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 {\n  \"jsonrpc\": \"2.0\",\n  \"id\": null,\n  \"error\": {\n    \"code\": -32000,\n    \"message\": \"Blast API is no longer available. Please update your integration to use Alc"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "wss://moonbeam.public.blastapi.io",
+        "chain": "Moonbeam",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://rpc.mainnet.oasys.games",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xf8"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://polygon-rpc.com",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"error\":\"message: API key disabled, reason: tenant disabled, json-rpc code: -32051, rest code: 403\"}"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://rpc-amoy.polygon.technology",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x13882"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://sepolia.drpc.org",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0xaa36a7"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://rpc.telos.net",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x28"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://rpc.viction.xyz",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x58"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://v1.mainnet.godwoken.io/rpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x116ea"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      },
+      {
+        "url": "https://rpc.poolz.finance/coti",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://www.poolz.finance/assets/index-cfaafef5.js"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://pad.chaingpt.org/",
+    "rpcs": [
+      {
+        "url": "https://rpc.walletconnect.org/v1",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "400 Failed to deserialize query string: missing field `chainId`"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org/v1/",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "400 Failed to deserialize query string: missing field `chainId`"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://ethereum-rpc.publicnode.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://bsc-rpc.publicnode.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/5993-0339d1148151b426.js"
+        ]
+      },
+      {
+        "url": "https://polygon-bor-rpc.publicnode.com",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x89"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://api.avax.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://arb1.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://base-rpc.publicnode.com/",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.era.zksync.io",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "ok",
+          "detail": "0x144"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.coredao.org",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x45c"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.xlayer.tech",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0xc4"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ok",
+          "detail": "0xe708"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.blast.io",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x13e31"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.berachain.com",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "ok",
+          "detail": "0x138de"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://sonic.drpc.org",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x92"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://bold-patient-pool.kaia-mainnet.quiknode.pro/38fe21b17b353a52cd80c12a52f858141c22de48/",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2019"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.matchain.io",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2ba"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://somnia-rpc.publicnode.com",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x13a7"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc3.monad.xyz",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x8f"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.coti.io/rpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x282b34"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.immutable.com",
+        "chain": "Immutable zkEVM",
+        "validation": {
+          "status": "ok",
+          "detail": "0x343b"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.incentiv.io",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x5e25"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc3.testnet.incentiv.io",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 This operation was aborted"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://sepolia-rollup.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x66eee"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://api.avax-test.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa869"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://sepolia.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x14a34"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.testnet.immutable.com",
+        "chain": "Immutable zkEVM",
+        "validation": {
+          "status": "ok",
+          "detail": "0x34a1"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "wss://rpc.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.sepolia.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ok",
+          "detail": "0xe705"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "wss://rpc.sepolia.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://testnet-rpc.monad.xyz",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x279f"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc-amoy.polygon.technology",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x13882"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://dream-rpc.somnia.network",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0xc488"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.soniclabs.com",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x92"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://rpc.blaze.soniclabs.com",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://xlayertestrpc.okx.com",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x7a0"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "wss://mainnet.era.zksync.io/ws",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://56.rpc.thirdweb.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://data-seed-prebsc-1-s1.bnbchain.org:8545",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x61"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://eth.merkle.io",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://polygon-rpc.com",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"error\":\"message: API key disabled, reason: tenant disabled, json-rpc code: -32051, rest code: 403\"}"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://sepolia.drpc.org",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0xaa36a7"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/pages/_app-ef2d5f2194766ed8.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed.bnbchain.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/5993-0339d1148151b426.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed1.defibit.io",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pad.chaingpt.org/_next/static/chunks/5993-0339d1148151b426.js"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://bullperks.com/",
+    "rpcs": []
+  },
+  {
+    "site": "https://duckstarter.io/",
+    "rpcs": []
+  },
+  {
+    "site": "https://bscs.finance/",
+    "rpcs": []
+  },
+  {
+    "site": "https://launchpad.bscs.finance/",
+    "rpcs": [
+      {
+        "url": "https://bsc-dataseed.binance.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed1.defibit.io",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.com",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://arb1.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://api.avax.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://56.rpc.thirdweb.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://eth.merkle.io",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://polygon.drpc.org",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x89"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://binance.llamarpc.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://250.rpc.thirdweb.com",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0xfa"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.era.zksync.io",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "ok",
+          "detail": "0x144"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "wss://mainnet.era.zksync.io/ws",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://opbnb-mainnet-rpc.bnbchain.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0xcc"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://rpc.dogechain.dog",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x7d0"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://evm-rpc.sei-apis.com/",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x531"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed4.defibit.io",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://launchpad.bscs.finance/static/js/main.ed1a05f7.js"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://gamezone.io/",
+    "rpcs": []
+  },
+  {
+    "site": "https://www.pinksale.finance/",
+    "rpcs": []
+  },
+  {
+    "site": "https://polkastarter.com/",
+    "rpcs": [
+      {
+        "url": "https://cloudflare-eth.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/41505-f5498dba76ce8a4a.js"
+        ]
+      },
+      {
+        "url": "https://arb1.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://sepolia-rollup.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x66eee"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://api.avax.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://api.avax-test.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa869"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/bsc",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\": \"2.0\", \"error\": {\"code\": -32000, \"message\": \"Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://data-seed-prebsc-1-s1.bnbchain.org:8545",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x61"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://polygon-rpc.com",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"error\":\"message: API key disabled, reason: tenant disabled, json-rpc code: -32051, rest code: 403\"}"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/polygon_mumbai",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 {\"error\":\"message: API key is not allowed to access blockchain, json-rpc code: -32052, rest code: 403\"}"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://rpc.sepolia.org",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/22413-1c905c3743f6e9bf.js"
+        ]
+      },
+      {
+        "url": "https://evm-rpc.sei-apis.com/",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x531"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/51945-19ba449194a62ae9.js"
+        ]
+      },
+      {
+        "url": "https://evm-rpc-testnet.sei-apis.com",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x530"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/51945-19ba449194a62ae9.js"
+        ]
+      },
+      {
+        "url": "https://quiet-light-sanctuary.base-mainnet.quiknode.pro/750c2d51e06f890ab4d74639f07d4d766f2e9528",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/51945-19ba449194a62ae9.js"
+        ]
+      },
+      {
+        "url": "https://ethereum-sepolia-rpc.publicnode.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xaa36a7"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/51945-19ba449194a62ae9.js"
+        ]
+      },
+      {
+        "url": "https://skilled-white-brook.quiknode.pro/958dad07f7dbcfef3a8bcbacd5f66e7ab5f7bdc7",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/51945-19ba449194a62ae9.js"
+        ]
+      },
+      {
+        "url": "https://rough-lingering-pine.bsc.quiknode.pro/12e1b3ca995d3592a310eec233a71722aa8b75b4",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://polkastarter.com/_next/static/chunks/51945-19ba449194a62ae9.js"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://daomaker.com/",
+    "rpcs": [
+      {
+        "url": "http://api.devnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "http://api.testnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "http://api.mainnet-beta.solana.com/",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://api.devnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://api.testnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://api.mainnet-beta.solana.com/",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.step.network",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x4d2"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.tenet.org",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 This operation was aborted"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://ethereum-rpc.publicnode.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://eth-mainnet.public.blastapi.io",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.mevblocker.io",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://bsc.publicnode.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed1.defibit.io",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/bnb",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://polygon-bor-rpc.publicnode.com",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x89"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/matic",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://polygon-pokt.nodies.app",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x89"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.fantom.network",
+        "chain": "Fantom",
+        "validation": {
+          "status": "ok",
+          "detail": "0xfa"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/ftm",
+        "chain": "Fantom",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://tenet-evm.publicnode.com",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 unsupported platform"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://base-rpc.publicnode.com",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/base",
+        "chain": "Base",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://base-pokt.nodies.app",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://arbitrum-one-rpc.publicnode.com",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://arb1.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/arb",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/celo",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://avalanche-c-chain-rpc.publicnode.com",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://api.avax.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/avax/c",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://linea-rpc.publicnode.com",
+        "chain": "Linea",
+        "validation": {
+          "status": "ok",
+          "detail": "0xe708"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ok",
+          "detail": "0xe708"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/linea",
+        "chain": "Linea",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.era.zksync.io",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "ok",
+          "detail": "0x144"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/zksync2-era",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "200 {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32001,\"message\":\"You've reached the usage limit for your current plan. To continue with higher limits and uninterrupted access"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://kava-evm-rpc.publicnode.com",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x8ae"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/kava_evm",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x8ae"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://kava-pokt.nodies.app",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x8ae"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://1rpc.io/",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "400 unknown network"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://solana-mainnet.g.alchemy.com/v2/04IthQuK85_FnmSF_Eyff",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://api.mainnet-beta.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org/v1",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "400 Failed to deserialize query string: missing field `chainId`"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org/v1/",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "400 Failed to deserialize query string: missing field `chainId`"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org/v1/json-rpc",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "400 Failed to deserialize query string: missing field `projectId`"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://mainnet.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://56.rpc.thirdweb.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://250.rpc.thirdweb.com",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0xfa"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "wss://rpc.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://eth.merkle.io",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "https://polygon.drpc.org",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x89"
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      },
+      {
+        "url": "wss://mainnet.era.zksync.io/ws",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://app.daomaker.com/_next/static/chunks/pages/_app-bbd967bbafeaf54f.js"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://pancakeswap.finance/",
+    "rpcs": [
+      {
+        "url": "https://sepolia-rollup.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x66eee"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://arb1.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://sepolia.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x14a34"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed.bnbchain.org/",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.monad.xyz",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x8f"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc1.monad.xyz",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x8f"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc3.monad.xyz",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x8f"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc-mainnet.monadinfra.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x8f"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://monad-mainnet.g.alchemy.com/v2/gnxn3T4VyKh1hmL6G4ARk",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32600,\"message\":\"Unspecified origin not on whitelist.\"}}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://tiniest-yolo-dew.monad-mainnet.quiknode.pro/2147641b9574aa3bfd7eb3ad9789114cfb7572a2",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"error\":\"UNAUTHORIZED\",\"instance\":\"tiniest-yolo-dew\",\"request-id\":\"\"}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed1.binance.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc-mainnet.maticvigil.com/",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 Our RPC has been shut down - thank you for 4 years of support!"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc-mumbai.matic.today/",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://api.avax.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa86a"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://api.avax-test.network/ext/bc/C/rpc",
+        "chain": "Avalanche",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa869"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://free.rpcpool.com",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 403,\"message\":\"Access forbidden\"}, \"id\": 1 }"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://sepolia.drpc.org",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0xaa36a7"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://eth.merkle.io",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://opbnb-mainnet-rpc.bnbchain.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0xcc"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "http://api.devnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "http://api.testnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "http://api.mainnet-beta.solana.com/",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://api.devnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://api.testnet.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://api.mainnet-beta.solana.com/",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://goerli-rollup.arbitrum.io/rpc",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.goerli.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://rpc.goerli.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://polygon-rpc.com",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"error\":\"message: API key disabled, reason: tenant disabled, json-rpc code: -32051, rest code: 403\"}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://56.rpc.thirdweb.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://testnet-rpc.monad.xyz",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x279f"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org/v1",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "400 Failed to deserialize query string: missing field `chainId`"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org/v1/",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "400 Failed to deserialize query string: missing field `chainId`"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://polygon.drpc.org",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x89"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://polygon.publicnode.com",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x89"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://polygon-public.nodies.app/",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x89"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.scroll.io",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x82750"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://wss-rpc.scroll.io/ws",
+        "chain": "",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://pancake-solanam-09ac.mainnet.rpcpool.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 403,\"message\":\"Your IP or provider is blocked from this endpoint\"}, \"id\": 1 }"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://robinett-76ulze-fast-mainnet.helius-rpc.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://api.mainnet-beta.solana.com",
+        "chain": "Solana",
+        "validation": {
+          "status": "ok",
+          "detail": "Solana getHealth"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://5.rpc.thirdweb.com",
+        "chain": "",
+        "validation": {
+          "status": "rpc-error-response",
+          "detail": "{\"code\":-32001,\"message\":\"Invalid chain\"}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://sepolia-rpc.scroll.io",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x8274f"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ok",
+          "detail": "0xe708"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://rpc.linea.build",
+        "chain": "Linea",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://mainnet.base.org",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://arbitrum-mainnet.rpc.privy.systems",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://arb-mainnet.g.alchemy.com/v2",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32600,\"message\":\"Must be authenticated!\"}}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://arb-mainnet.g.alchemy.com/v2",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://arbitrum-mainnet.infura.io/v3",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 invalid project id"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://arbitrum-mainnet.infura.io/ws/v3",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://arbitrum-sepolia.rpc.privy.systems",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://base-mainnet.rpc.privy.systems",
+        "chain": "Base",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://base-mainnet.blastapi.io",
+        "chain": "Base",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 {\n  \"jsonrpc\": \"2.0\",\n  \"id\": null,\n  \"error\": {\n    \"code\": -32000,\n    \"message\": \"Blast API is no longer available. Please update your integration to use Alc"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://base-mainnet.blastapi.io",
+        "chain": "Base",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://base-sepolia.rpc.privy.systems",
+        "chain": "Base",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://celo-mainnet.infura.io/v3",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 invalid project id"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://mainnet.rpc.privy.systems",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://eth-mainnet.g.alchemy.com/v2",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32600,\"message\":\"Must be authenticated!\"}}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://eth-mainnet.g.alchemy.com/v2",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://mainnet.infura.io/v3",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 invalid project id"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://mainnet.infura.io/ws/v3",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://cloudflare-eth.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://optimism-mainnet.rpc.privy.systems",
+        "chain": "Optimism",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://opt-mainnet.g.alchemy.com/v2",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32600,\"message\":\"Must be authenticated!\"}}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://opt-mainnet.g.alchemy.com/v2",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://optimism-mainnet.infura.io/v3",
+        "chain": "Optimism",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 invalid project id"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://optimism-mainnet.infura.io/ws/v3",
+        "chain": "Optimism",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://optimism-sepolia.rpc.privy.systems",
+        "chain": "Optimism",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://optimism-sepolia.infura.io/v3",
+        "chain": "Optimism",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 invalid project id"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://polygon-mainnet.rpc.privy.systems",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://polygon-mainnet.g.alchemy.com/v2",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32600,\"message\":\"Must be authenticated!\"}}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://polygon-mainnet.g.alchemy.com/v2",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://polygon-mainnet.infura.io/v3",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 invalid project id"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://polygon-mainnet.infura.io/ws/v3",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://polygon-amoy.rpc.privy.systems",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://polygon-amoy.infura.io/v3",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 invalid project id"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://polygon-amoy.infura.io/ws/v3",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc-amoy.polygon.technology",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x13882"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://sepolia.rpc.privy.systems",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://eth-sepolia.g.alchemy.com/v2",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"jsonrpc\":\"2.0\",\"id\":1,\"error\":{\"code\":-32600,\"message\":\"Must be authenticated!\"}}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://eth-sepolia.g.alchemy.com/v2",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://sepolia.infura.io/v3",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 invalid project id"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://sepolia.infura.io/ws/v3",
+        "chain": "",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.sepolia.org",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL was not found"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.zora.energy",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x76adf1"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://rpc.zora.energy",
+        "chain": "",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://sepolia.rpc.zora.energy",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x3b9ac9ff"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://sepolia.rpc.zora.energy",
+        "chain": "",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://testnet.rpc.zora.energy",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://testnet.rpc.zora.energy",
+        "chain": "",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://ethereum-holesky.publicnode.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 unsupported platform"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://celo-alfajores.infura.io/v3",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://api.node.glif.io/rpc/v1",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x13a"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://api.calibration.node.glif.io/rpc/v1",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x4cb2f"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://berachain-artio.rpc.privy.systems",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.mainnet.lukso.network",
+        "chain": "Lukso",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2a"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://ws-rpc.mainnet.lukso.network",
+        "chain": "Lukso",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://linea-goerli.infura.io/v3",
+        "chain": "Linea",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://linea-goerli.infura.io/ws/v3",
+        "chain": "Linea",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.redstonechain.com",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.garnetchain.com",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.wallet.coinbase.com",
+        "chain": "Base",
+        "validation": {
+          "status": "rpc-error-response",
+          "detail": "{\"code\":-32601,\"message\":\"the method eth_chainId does not exist/is not available\"}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.walletconnect.org/v1/?chainId=eip155:",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "400 Failed to deserialize query string: missing field `projectId`"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://80001.rpc.thirdweb.com",
+        "chain": "",
+        "validation": {
+          "status": "rpc-error-response",
+          "detail": "{\"code\":-32001,\"message\":\"Invalid chain\"}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://opbnb-mainnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0xcc"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed.bnbchain.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://open-platform-ap.nodereal.io/",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "404 {\"code\":404,\"message\":\"Not Found\"}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/mainnet/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/ropsten/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/rinkeby/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/goerli/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://ethereum.api.nodesmith.io/v1/kovan/jsonrpc",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://mainnet.era.zksync.io",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "ok",
+          "detail": "0x144"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "wss://mainnet.era.zksync.io/ws",
+        "chain": "zkSync Era",
+        "validation": {
+          "status": "ws-not-probed",
+          "detail": ""
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://data-seed-prebsc-1-s1.bnbchain.org:8545",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x61"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://opbnb-testnet-rpc.bnbchain.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x15eb"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://arbitrum-one.publicnode.com",
+        "chain": "Arbitrum",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://bsc.publicnode.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed1.defibit.io",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed1.bnbchain.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://bsc-testnet-dataseed.bnbchain.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x61"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://bsc-prebsc-dataseed.bnbchain.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x61"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://ethereum.publicnode.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://eth-goerli.public.blastapi.io",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 {\n  \"jsonrpc\": \"2.0\",\n  \"id\": null,\n  \"error\": {\n    \"code\": -32000,\n    \"message\": \"Blast API is no longer available. Please update your integration to use Alc"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://linea-testnet.rpc.thirdweb.com",
+        "chain": "Linea",
+        "validation": {
+          "status": "rpc-error-response",
+          "detail": "{\"code\":-32001,\"message\":\"Invalid chain\"}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://consensys-zkevm-goerli-prealpha.infura.io/v3/93e8a17747e34ec0ac9a554c1b403965",
+        "chain": "Polygon",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "0 fetch failed"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://base.publicnode.com",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://testnet-rpc2.monad.xyz/52227f026fa8fac9e2014c58fbf5643369b3bfc6",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x279f"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://lb.nodies.app/v1/2e310df0bb5746dfa7b75c789b5a86a6",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://lb.nodies.app/v1/685a68cebea644a5bda56d7d86c7a58d",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x1"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://lb.nodies.app/v1/5067d159444c4d159b9d2c7ebc356c1a",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa4b1"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://opbnb.publicnode.com",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0xcc"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://lb.nodies.app/v1/0abc2c55fd444b198a6b2f72b17529bb",
+        "chain": "",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://base.meowrpc.com",
+        "chain": "Base",
+        "validation": {
+          "status": "ok",
+          "detail": "0x2105"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/pages/_app-07b139cd1b9635e3.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://eth.llamarpc.com",
+        "chain": "Ethereum",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "521 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/8576-8ab58dd271ac62db.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://bsc-dataseed.binance.org",
+        "chain": "BSC/BNB",
+        "validation": {
+          "status": "ok",
+          "detail": "0x38"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/8576-8ab58dd271ac62db.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.ftm.tools",
+        "chain": "Fantom",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "401 {\"error\":\"message: API key disabled, json-rpc code: -32051, rest code: 403\"}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/8576-8ab58dd271ac62db.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.api.moonbeam.network",
+        "chain": "Moonbeam",
+        "validation": {
+          "status": "ok",
+          "detail": "0x504"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/8576-8ab58dd271ac62db.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://zkevm-rpc.com",
+        "chain": "Polygon",
+        "validation": {
+          "status": "ok",
+          "detail": "0x44d"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/8576-8ab58dd271ac62db.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://pacific-rpc.manta.network/http",
+        "chain": "Manta",
+        "validation": {
+          "status": "ok",
+          "detail": "0xa9"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/8576-8ab58dd271ac62db.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpc.ankr.com/blast",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 {\"error\":\"message: API key is not allowed to access blockchain, json-rpc code: -32052, rest code: 403\"}"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/8576-8ab58dd271ac62db.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      },
+      {
+        "url": "https://rpcman.orbs.network/rpc?chainId=",
+        "chain": "",
+        "validation": {
+          "status": "unconfirmed",
+          "detail": "403 Missing appId in query string !"
+        },
+        "sources": [
+          "https://pancakeswap.finance/_next/static/chunks/8576-8ab58dd271ac62db.js?dpl=dpl_3Uh1LEy2ABuJZKP2iKbdkRASEqvN"
+        ]
+      }
+    ]
+  },
+  {
+    "site": "https://metavpad.com/",
+    "rpcs": []
+  },
+  {
+    "site": "https://velaspad.io/",
+    "rpcs": []
+  }
+]
